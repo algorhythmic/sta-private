@@ -1,0 +1,2 @@
+# sta-private
+Private Resources
